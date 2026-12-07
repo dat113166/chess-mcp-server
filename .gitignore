@@ -8,3 +8,5 @@ __pycache__/
 # Môi trường ảo (phòng khi sau này tạo)
 venv/
 .venv/
+# Cache của pytest
+.pytest_cache/
